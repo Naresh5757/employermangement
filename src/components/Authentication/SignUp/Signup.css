@@ -1,0 +1,73 @@
+.signup-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: black; 
+}
+
+.signup-box {
+  background-color: #121212; 
+  padding: 32px;
+  border-radius: 12px;
+  border: 2px solid #9b59b6; 
+  width: 100%;
+  max-width: 400px; 
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.signup-avatar {
+  background-color: #9b59b6 !important; 
+}
+
+.signup-button {
+  background-color: #9b59b6 !important; 
+  color: white !important;
+}
+
+.signup-button:hover {
+  background-color: #7d3c98 !important; 
+}
+.signup-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: black; 
+}
+
+.signup-box {
+  background-color: #121212; 
+  padding: 32px;
+  border-radius: 12px;
+  border: 2px solid #9b59b6; 
+  width: 100%;
+  max-width: 400px; 
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.signup-avatar {
+  background-color: #9b59b6 !important; 
+}
+
+.signup-textfield .MuiOutlinedInput-root {
+  border: 2px solid #9b59b6 !important; 
+  border-radius: 8px !important;
+}
+
+.signup-textfield .MuiOutlinedInput-root:hover {
+  border-color: #7d3c98 !important; 
+}
+
+.signup-button {
+  background-color: #9b59b6 !important;
+  color: white !important;
+}
+
+.signup-button:hover {
+  background-color: #7d3c98 !important; 
+}
